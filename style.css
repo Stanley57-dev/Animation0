@@ -1,0 +1,151 @@
+/*     
+        button {
+            background-color: brown;
+            color: white;
+            padding:  12px 23px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s ease;
+           
+        }
+        button:hover {
+            background: rgb(66, 4, 4);
+            transform: scale(1.1);
+        }
+        /* using @keyframes */
+        /* .ball {
+            width: 50px;
+            height: 50px;
+            background: red;
+            border-radius: 50%;
+            position: relative;
+            animation: bounce 2s infinite ease-in-out;
+        }
+        @keyframes bounce {
+            0%, 100% { top:0; }
+            50% {top: 200px;}
+            0% {left: 100px;}
+            50% {bottom: 200px;}
+        }
+    
+    .spinner {
+        width: 60px;
+        height: 60px;
+        border: 6px solid white;
+        border-top-color:blue;
+        border-radius: 50%;
+        background-color: aqua;
+        animation: spin 1s infinite linear ;
+    }
+     @keyframes spin {
+        100% {transform: rotate(360deg);}
+       
+        }  */
+
+   /* #box {
+    width: 50px;
+    height: 50px;
+    background: brown;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    }   
+
+      .container {
+            width: 400px;
+            height: 400px;
+           border: 3px solid brown;
+            position: relative;
+            overflow: hidden;
+        }
+
+          .box {
+            width: 50px;
+            height: 50px;
+            background: red;
+            position: absolute;
+            animation: moveBox 8s linear infinite;
+        }
+
+        @keyframes moveBox {
+     0%  {top: 0; left: 0; background: red;} /*start */
+     /* 25% {top: 0; left: 350px; background: blue;} 
+     50% {top: 350px; left: 360px; background: green;}
+     75% {top: 350px;; left: 0; background: purple;}
+     100%{top: 0; left: 0; background: red;}
+        } */ 
+   body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: peru;
+     animation: colorChange 3s infinite ease-in-out;
+}
+   @keyframes colorChange {
+    5% {background: linear-gradient(rgba(2, 2, 51, 0.192),rgb(78, 39, 39),rgb(13, 65, 13));}
+    20% {background: linear-gradient(rgb(39, 1, 11),rgb(88, 83, 83),rgb(40, 4, 56));}
+    40% {background: linear-gradient(rgb(61, 61, 122),rgb(233, 224, 224),rgb(24, 26, 24));}
+    89% {background: linear-gradient(rgb(109, 109, 228),red,rgb(248, 246, 246));}
+   }
+  .container {
+      width: 320px;
+     height: 280px;
+     background: rgb(224, 204, 204);  
+     border-radius: 20px;
+     align-self:center;
+     box-shadow: 6px 2px rgb(39, 6, 6);
+    background: linear-gradient(rgb(116, 194, 190),rgb(128, 94, 0));
+
+ 
+       
+  }
+
+ 
+  form{
+    display:block ;
+    justify-self: center;
+    align-self: center;
+ 
+  }
+  h1{
+    color: red;
+   display:block ;
+    justify-self: center;
+    align-self: center;
+    animation: bounce 1s infinite ;
+  }
+  @keyframes bounce {
+     0%, 100% { transform: translateY(0);}
+     50% {transform: translateY(-20px);}
+  }
+  input {
+    border-radius: 10px;
+    height: 30px;
+    
+  }
+  button{
+   background: red;
+   color: white;
+   width: 70px;
+   height: 30px;
+   border: none;
+   border-radius: 10px;
+     display:block ;
+    justify-self: center;
+    align-self: center;
+   cursor: pointer;
+
+  }
+  button:hover {
+ animation: catchMe 1s infinite;
+  }
+
+@keyframes catchMe {
+    0%  {transform: translate(0, 0); } 
+     25% { transform: translateX(120px, -20px);} 
+     50% {transform: translate(-120px, 20px); }
+     75%{transform: translateY(100px, 40px); }
+     100%{transform: translateZ(0, 0); }
+}
